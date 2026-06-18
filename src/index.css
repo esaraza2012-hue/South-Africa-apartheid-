@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Theme custom colors representing South African soil and history */
+  --color-sah-gold: #fcc21b;
+  --color-sah-green: #007a4a;
+  --color-sah-red: #e03c31;
+  --color-sah-blue: #002395;
+  --color-sah-clay: #b85a3c;
+  --color-sah-chalk: #fcfbf7;
+}
+
+html, body {
+  font-family: var(--font-sans);
+  background-color: #f7f6f0; /* Paper-like warm ivory background */
+  color: #1f2937;
+  overflow-x: hidden;
+}
+
+/* Beautiful custom typewriter look for notes */
+.notebook-paper {
+  background-image: radial-gradient(#e5e7eb 1.5px, transparent 1.5px);
+  background-size: 24px 24px;
+}
+

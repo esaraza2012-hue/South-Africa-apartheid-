@@ -1,0 +1,6 @@
+{
+  "name": "Apartheid in South Africa",
+  "description": "An interactive history project about Apartheid in South Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
